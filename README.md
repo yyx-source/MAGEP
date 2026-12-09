@@ -24,19 +24,6 @@ and CORAL/MMD loss align source/target feature distributions.
 ```bash
   MAGEP/
   |-- test_main.py               Main entry: training + fine-tuning + evaluation
-  |-- preprocssing/              Data preprocessing scripts
-  |   |-- preenv0.py            Split environment CSV by location
-  |   |-- preenv1.py           Timestamp formatting
-  |   |-- preenv2.py           Clean + fill missing environment data
-  |   |-- pregene0.py          VCF QC + LD pruning (PLINK)
-  |   |-- pregene1.py         VCF -> CSV genotype matrix
-  |   |-- pregene2.py         Raw VCF preview utility
-  |   |-- pregene3.py         Split genotype by location
-  |   |-- pregene4.py         Deduplicate + align genotype with phenotype
-  |   |-- prepheno0.py          Split phenotype CSV by location
-  |   |-- prepheno1.py         Clean pedigree column
-  |   |-- prepheno2.py         Column filtering (height + yield only)
-  |   |-- prepheno3.py         Remove NaN rows
   |
   |-- model/
   |   |-- model.py               MAGEP Model
