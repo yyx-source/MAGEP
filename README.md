@@ -60,8 +60,13 @@ produces the following tensors for each sample:
  - PLINK (for genotype QC preprocessing only)
   ```
 ### Data Preprocessing
-  Place raw data files and edit file paths in preprocessing scripts as needed.
-  Run preprocessing scripts in the following order:
+  Place data files as needed. For example, preprocessing the datasets in the following order:
+  (1) Genetype：Raw genotypic data were obtained from: https://doi.org/10.25739/anqq-sg86 (310 inbred lines, 2 testers). The Hybrid genotypes were synthesized from the parental genotypes using the TASSEL 5.
+  Then, subsequent quality control of the SNP marker was performed using PLINK. The resulting VCF files contained genotypes 0/0 and 1/1, and the genotypic matrix was encoded as 0, 1
+  (with missing genotypes coded as -1).
+  (2) Environment: Raw environment data were obtained from: https://doi.org/10.25739/anqq-sg86. 
+  (3) Phenotype: Raw environment data were obtained from: https://doi.org/10.25739/anqq-sg86. 
+  * Only samples with simultaneously available genotype, environment, and phenotype records were retained for subsequent analyses.
 
 ### Training
   Run the pipeline:
